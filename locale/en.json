@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DSH Sync",
+    "description": "A \"Sync\" entry in the left sidebar: fill in the WebDAV URL, username, password/app password and remote root, check sync items, then upload or pull. Only checked items are processed; placeholder and exclusion rules follow dsh-sync.ps1. The WebDAV password is kept in the DSH credentials store and never enters sync payloads, settings, or logs."
+  }
+}
